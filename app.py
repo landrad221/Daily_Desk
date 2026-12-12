@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 # coding: utf-8
 # carregando bibliotecas padrao 
-from logging import root
 import sqlite3
 import ctypes
 import tkinter as tk
@@ -57,8 +56,6 @@ def unregister_fonts():
             FR_PRIVATE,
             None
         )
-
-
 
 def preparar_fonte(root):
     # Use the actual font family name embedded in the TTF.
@@ -464,7 +461,7 @@ def executar() -> None:
     register_fonts()
     janela = tk.Tk()
     preparar_fonte(janela)
-    
+
     banco = BancoDeDados(Path(__file__).with_name("mensageria.db"))
     Aplicativo(janela, banco)
 
